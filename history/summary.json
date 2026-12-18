@@ -4,16 +4,16 @@
     "url": "https://80px.com/health.txt",
     "icon": "https://icons.duckduckgo.com/ip3/80px.com.ico",
     "slug": "80px-com",
-    "status": "down",
-    "uptime": "99.87%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.56%",
-    "time": 369,
-    "timeDay": 176,
-    "timeWeek": 221,
-    "timeMonth": 239,
+    "status": "up",
+    "uptime": "99.86%",
+    "uptimeDay": "80.39%",
+    "uptimeWeek": "97.20%",
+    "uptimeMonth": "99.36%",
+    "uptimeYear": "99.51%",
+    "time": 368,
+    "timeDay": 208,
+    "timeWeek": 226,
+    "timeMonth": 240,
     "timeYear": 338,
     "dailyMinutesDown": {
       "2026-07-09": 161,
@@ -21,7 +21,7 @@
       "2026-09-09": 9,
       "2026-10-07": 434,
       "2026-11-10": 335,
-      "2026-12-18": 0
+      "2026-12-18": 282
     }
   }
 ]
